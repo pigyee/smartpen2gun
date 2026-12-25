@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 开火 / 换弹：按下变实心橙色，禁用变暗 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <shape android:shape="oval">
+            <solid android:color="#4D1B1E24" />
+            <stroke android:width="3dp" android:color="#66FF9A1F" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <solid android:color="#E6FF9A1F" />
+            <stroke android:width="3dp" android:color="#FFFFFFFF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#8A1B1E24" />
+            <stroke android:width="3dp" android:color="#FFFF9A1F" />
+        </shape>
+    </item>
+</selector>

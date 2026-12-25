@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 3D 画面：点一下开火，横向拖动绕 Y 轴转动枪口 -->
+    <com.pig810.smartpen2gun.GameView
+        android:id="@+id/gl_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- 顶部中间：切换武器 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="6dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/prev_button"
+            style="@style/SmallButton"
+            android:contentDescription="@string/prev_weapon"
+            android:src="@drawable/ic_arrow_left" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp">
+
+            <TextView
+                android:id="@+id/weapon_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:shadowColor="#FF000000"
+                android:shadowDy="1"
+                android:shadowRadius="3"
+                android:textColor="#FFFFFFFF"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/weapon_dots"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:shadowColor="#FF000000"
+                android:shadowRadius="3"
+                android:textColor="#FFFF9A1F"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/next_button"
+            style="@style/SmallButton"
+            android:contentDescription="@string/next_weapon"
+            android:src="@drawable/ic_arrow_right" />
+    </LinearLayout>
+
+    <!-- 右上角：闪光灯 / 甩动开火 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="6dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/torch_chip"
+            style="@style/Chip"
+            android:text="@string/torch" />
+
+        <TextView
+            android:id="@+id/shake_chip"
+            style="@style/Chip"
+            android:layout_marginTop="6dp"
+            android:text="@string/shake" />
+    </LinearLayout>
+
+    <!-- 右下角：弹药 + 换弹 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginBottom="10dp"
+        android:layout_marginEnd="14dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/status_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:shadowColor="#FF000000"
+            android:shadowRadius="3"
+            android:textColor="#FFFFC069"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/ammo_big"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:shadowColor="#FF000000"
+                android:shadowDy="1"
+                android:shadowRadius="4"
+                android:textColor="#FFFFFFFF"
+                android:textSize="40sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/ammo_cap"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:shadowColor="#FF000000"
+                android:shadowRadius="3"
+                android:textColor="#B3FFFFFF"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/reload_button"
+            style="@style/BigButton"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:text="@string/reload"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <!-- 左下角：开火 -->
+    <TextView
+        android:id="@+id/fire_button"
+        style="@style/BigButton"
+        android:layout_width="86dp"
+        android:layout_height="86dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginBottom="14dp"
+        android:layout_marginStart="18dp"
+        android:text="@string/fire"
+        android:textSize="22sp" />
+
+    <!-- 底部中间：提示 + 当前朝向 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="8dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/hint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#66000000"
+            android:gravity="center"
+            android:lineSpacingExtra="3dp"
+            android:padding="8dp"
+            android:text="@string/hint"
+            android:textColor="#E6FFFFFF"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/yaw_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:shadowColor="#FF000000"
+            android:shadowRadius="3"
+            android:textColor="#B3FFFFFF"
+            android:textSize="12sp" />
+    </LinearLayout>
+</FrameLayout>

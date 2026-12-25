@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 自适应图标前景：枪口 + 星形枪口焰（内容都落在中间 66dp 的安全区里） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFB300"
+        android:pathData="M90,54 L71.7,58 L81.8,73.8 L66,63.7 L62,82 L58,63.7 L42.2,73.8 L52.3,58 L34,54 L52.3,50 L42.2,34.2 L58,44.3 L62,26 L66,44.3 L81.8,34.2 L71.7,50 Z" />
+    <path
+        android:fillColor="#FF2E343D"
+        android:pathData="M16,46 h40 v16 h-40 a4,4 0 0 1 -4,-4 v-8 a4,4 0 0 1 4,-4 z" />
+    <path
+        android:fillColor="#FF4A525E"
+        android:pathData="M52,46 h4 v16 h-4 z" />
+    <path
+        android:fillColor="#FFFFF3C4"
+        android:pathData="M62,45 a9,9 0 1 0 0.01,0 z" />
+</vector>

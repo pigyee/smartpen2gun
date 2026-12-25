@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">smartpen2gun</string>
+
+    <string name="fire">开火</string>
+    <string name="reload">换弹</string>
+    <string name="prev_weapon">上一把武器</string>
+    <string name="next_weapon">下一把武器</string>
+
+    <string name="torch">闪光灯</string>
+    <string name="shake">甩动开火</string>
+    <string name="chip_on">%1$s 开</string>
+    <string name="chip_off">%1$s 关</string>
+
+    <string name="hint">左右拖动画面 = 绕 Y 轴转动枪口方向\n点画面 = 开火 · 按住「开火」= 连发</string>
+    <string name="empty_hint">弹已打空，自动装填</string>
+    <string name="reloading_hint">换弹中…</string>
+
+    <string name="yaw_format">枪口朝向 %1$s · Y轴 %2$s°</string>
+    <string name="yaw_right">正右</string>
+    <string name="yaw_right_front">右前</string>
+    <string name="yaw_front">正前</string>
+    <string name="yaw_left_front">左前</string>
+    <string name="yaw_left">正左</string>
+    <string name="yaw_left_back">左后</string>
+    <string name="yaw_back">正后</string>
+    <string name="yaw_right_back">右后</string>
+
+    <string name="torch_rationale">开枪时用闪光灯当枪口焰，需要相机权限</string>
+    <string name="torch_granted">已开启：开枪时闪光灯会亮一下</string>
+    <string name="torch_denied">没有相机权限，闪光灯枪口焰不可用（画面里的枪口焰不受影响）</string>
+    <string name="torch_failed">闪光灯点亮失败：%1$s</string>
+    <string name="no_flash">这台设备没有闪光灯</string>
+    <string name="render_error_title">画面渲染出错</string>
+    <string name="crash_saved">错误详情已保存到：</string>
+    <string name="retry">重试</string>
+    <string name="exit">退出</string>
+
+    <string name="no_accelerometer">这台设备没有加速度传感器，无法甩动开火</string>
+</resources>
