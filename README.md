@@ -1,19 +1,19 @@
 # smartpen2gun
-smartpen2gun 是一个把词典笔(SmartPen)变成 3D 枪械模拟器的安卓应用。整个项目用 Kotlin + OpenGL ES 2.0 从零实现,不依赖 AndroidX、不引入任何原生库(.so),所有 3D 模型、贴图与音效均由**程序化生成(Procedural Generation)**产出,APK 体积极小,老旧设备也能流畅运行。
+**smartpen2gun** 是一个把**词典笔(SmartPen)变成 3D 枪械模拟器**的安卓应用。整个项目用 Kotlin + OpenGL ES 2.0 从零实现,不依赖 AndroidX、不引入任何原生库(.so),所有 3D 模型、贴图与音效均由**程序化生成(Procedural Generation)**产出,APK 体积极小,老旧设备也能流畅运行。
 
-✨ 功能特性
-    🔫 六种武器:M1911、蟒蛇 .357(Python .357)、MP5、AK-47、M870、AWM,每种武器拥有独立弹量与专属换弹动画
-    💥 拟真射击反馈:枪声、后坐力震动、抛壳、枪口火光、换弹动画一应俱全
-    🖐 拖拽旋转:手指拖动即可绕 Y 轴旋转枪械模型,并实时显示当前角度
-    🔦 手电联动:手电筒随射击同步明灭(需相机权限)
-    📳 摇一摇开火:可选的体感触发方式
-    🧩 零外部资源:模型、贴图、音效全部程序化生成,无需任何美术素材
+### ✨ 功能特性
+- 🔫 **六种武器**:M1911、蟒蛇 .357(Python .357)、MP5、AK-47、M870、AWM,每种武器拥有独立弹量与专属换弹动画
+- 💥 **拟真射击反馈**:枪声、后坐力震动、抛壳、枪口火光、换弹动画一应俱全
+- 🖐 **拖拽旋转**:手指拖动即可绕 Y 轴旋转枪械模型,并实时显示当前角度
+- 🔦 **手电联动**:手电筒随射击同步明灭(需相机权限)
+- 📳 **摇一摇开火**:可选的体感触发方式
+- 🧩 **零外部资源**:模型、贴图、音效全部程序化生成,无需任何美术素材
 
-🛠 技术亮点
-    纯 Kotlin(约 85.7%)+ Python(资源生成脚本,约 14.3%)
-    OpenGL ES 2.0 渲染:无 AndroidX、无 Native Library、零第三方依赖
-    最低支持 Android 7.0(32 位 armeabi-v7a)
-    构建环境:JDK 17+ 与 Android SDK 34,./gradlew :app:assembleRelease 一键打包
+### 🛠 技术亮点
+- 纯 **Kotlin**(约 85.7%)+ **Python**(资源生成脚本,约 14.3%)
+- **OpenGL ES 2.0** 渲染:无 AndroidX、无 Native Library、零第三方依赖
+- 最低支持 **Android 7.0**(32 位 armeabi-v7a)
+- 构建环境:JDK 17+ 与 Android SDK 34,`./gradlew :app:assembleRelease` 一键打包
 
 ## 操作
 
