@@ -1,4 +1,5 @@
 # smartpen2gun
+![screenshot-202612261340.png](http://pics.nqh.qzz.io/images/2026/12/4813ac94dc002da5691cd50342514841.png)
 **smartpen2gun** 是一个把**词典笔(SmartPen)变成 3D 枪械模拟器**的安卓应用。整个项目用 Kotlin + OpenGL ES 2.0 从零实现,不依赖 AndroidX、不引入任何原生库(.so),所有 3D 模型、贴图与音效均由**程序化生成(Procedural Generation)**产出,APK 体积极小,老旧设备也能流畅运行。
 
 ### ✨ 功能特性
